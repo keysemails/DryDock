@@ -330,7 +330,7 @@ Unlike permissive licenses (MIT, Apache), GPL-3.0 ensures:
 
 ### Full License
 
-See the [LICENSE.txt](LICENSE.txt) file for complete terms and conditions.
+See the [LICENSE.txt](LICENSE) file for complete terms and conditions.
 
 ---
 
