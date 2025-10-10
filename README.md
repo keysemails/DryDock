@@ -1,7 +1,8 @@
 [![Version](https://img.shields.io/badge/version-1.0.5-blue.svg)](https://github.com/savannah-i-g/DryDock)
 [![License](https://img.shields.io/badge/license-GPL3.0-green.svg)](LICENSE)
 [![Compatibility](https://img.shields.io/badge/AI-Claude%20Code-orange.svg)](https://github.com/savannah-i-g/DryDock)
-[![Compatibility](https://img.shields.io/badge/Functionality-Agent%20Construction%20Framework-red.svg)](https://github.com/savannah-i-g/DryDock)
+[![Functionality](https://img.shields.io/badge/Functionality-Agent%20Construction%20Framework-red.svg)](https://github.com/savannah-i-g/DryDock)
+[![Agent](https://img.shields.io/badge/Claude%20Agent%20Suport-Yes-green.svg)](https://github.com/savannah-i-g/DryDock)
 ![Logo](https://raw.githubusercontent.com/savannah-i-g/ShimazuSystems-resources/main/visuals/DryDock_Transparent_White_Shadow.png)
 **Build production-ready AI agents in minutes using modular prompt architecture.**
 
