@@ -44,23 +44,96 @@ DryDock generates:
 
 Simply provide the generated activation key to Claude, and your agent is ready to work!
 
+## Agent Execution Modes
+
+DryDock agents can operate in two modes, giving you flexibility based on your task needs:
+
+### Interactive Mode (Traditional)
+**Best for:** Exploratory tasks, learning, when you want step-by-step control
+
+Activate your generated agent by providing its `.activationkey` file:
+```
+Provide: output/developer/developer.activationkey
+```
+
+The agent presents an interactive menu, asks clarifying questions, and guides you through each step of the workflow.
+
+### Autonomous Mode (Runtime) - NEW
+**Best for:** Well-defined tasks, batch operations, autonomous execution to completion
+
+Use the DryDock Runtime subagent to execute agents autonomously:
+```
+"Use drydock-runtime to review this code for security issues"
+```
+
+The runtime:
+1. Automatically loads the appropriate DryDock agent (e.g., Developer)
+2. Executes its capabilities using workflows, decision logic, and quality gates
+3. Runs to completion without requiring user interaction
+4. Returns comprehensive, professional results
+
+**Same agent configuration, two execution modes.** Choose based on your task:
+- Need guidance and control? → Interactive mode
+- Want autonomous execution? → Runtime mode
+
+### Runtime System
+
+Located in `.claude/agents/`, the runtime system enables autonomous execution of DryDock agents:
+
+**Components:**
+- **drydock-runtime** - Main autonomous execution engine
+- **drydock-selector** - Agent discovery and recommendation helper
+- **tool_mappings.library** - Permission-to-tool mapping system
+
+**How it works:**
+```
+User Request → Runtime Subagent → Loads DryDock Agent Config →
+Executes Autonomously → Returns Results
+```
+
+**Examples:**
+```bash
+# Code review with security focus
+"Use drydock-runtime to review this authentication code for vulnerabilities"
+
+# Project planning
+"Use drydock-runtime to create a project plan for implementing SSO"
+
+# API documentation
+"Use drydock-runtime to generate API docs for the user service"
+
+# Discover available agents
+"Use drydock-selector to show what agents I have"
+```
+
+The runtime preserves all DryDock sophistication - workflows, decision logic, quality gates, and personality - while executing autonomously to completion.
+
+**Learn more:** See `.claude/agents/README.md` for complete runtime documentation.
+
 ## Architecture
 
 ```
 dry_dock/
 ├── drydock.activationkey          # DryDock bootstrap
 ├── drydock_core.drydock           # DryDock builder system
-├── templates/                     # Pre-built agent templates
+├── .claude/                       # Runtime system (autonomous execution)
+│   └── agents/
+│       ├── drydock-runtime.md     # Autonomous execution engine
+│       ├── drydock-selector.md    # Agent discovery helper
+│       └── README.md              # Runtime documentation
+├── templates/                     # Pre-built agent templates (20 roles)
 │   ├── project_manager.template
 │   ├── developer.template
 │   ├── qa_engineer.template
-│   └── [more templates]
+│   └── [17 more templates]
 ├── library/                       # Reusable components
 │   ├── core_functions.library     # Function definitions
 │   ├── personalities.library      # Communication styles
-│   └── workflows.library          # Orchestration patterns
+│   ├── workflows.library          # Orchestration patterns
+│   ├── security_policies.library  # Security frameworks
+│   └── tool_mappings.library      # Permission-to-tool mappings
 ├── output/                        # Your generated agents
-└── CLAUDE.md                      # Orchestration, keeps System in check (not used to build this system, used to guide post-production)
+└── CLAUDE.md                      # System orchestration guide
 
 ```
 
@@ -271,6 +344,8 @@ DryDock enforces security at multiple levels:
 - ⚒ Complete file generation system
 - ⚒ Security policies library with compliance frameworks (GDPR, HIPAA, PCI DSS, SOC 2)
 - ⚒ Workflow orchestration patterns (8 patterns + error handling)
+- ⚒ **Runtime System** - Autonomous execution of DryDock agents via Claude Code subagents
+- ⚒ Dual execution modes (Interactive & Autonomous)
 
 ### Coming Soon
 - Template versioning and update system
@@ -280,6 +355,8 @@ DryDock enforces security at multiple levels:
 - Performance analytics for generated agents
 - Multi-language prompt generation
 - Agent testing framework
+- Multi-agent runtime coordination (orchestrate multiple DryDock agents autonomously)
+- Runtime learning system (improve execution based on history)
 
 ### Future
 - Multi-agent coordination and orchestration templates
