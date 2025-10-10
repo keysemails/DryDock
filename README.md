@@ -1,4 +1,4 @@
-[![Version](https://img.shields.io/badge/version-1.0.0-blue.svg)](https://github.com/savannah-i-g/DryDock)
+[![Version](https://img.shields.io/badge/version-1.0.5-blue.svg)](https://github.com/savannah-i-g/DryDock)
 [![License](https://img.shields.io/badge/license-GPL3.0-green.svg)](LICENSE)
 [![Compatibility](https://img.shields.io/badge/AI-Claude%20Code-orange.svg)](https://github.com/savannah-i-g/DryDock)
 [![Compatibility](https://img.shields.io/badge/Functionality-Agent%20Construction%20Framework-red.svg)](https://github.com/savannah-i-g/DryDock)
