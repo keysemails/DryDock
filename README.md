@@ -1,12 +1,12 @@
-# AgentDryDock
+# DryDock
 
 **Build production-ready AI agents in minutes using modular prompt architecture.**
 
-AgentDryDock is a meta-framework that creates specialized AI agents for business and productivity roles. It acts as an intelligent "shipyard" where agents are designed, configured, validated, and deployed—entirely within Claude Code.
+DryDock is a meta-framework that creates specialized AI agents for business and productivity roles. It acts as an intelligent "shipyard" where agents are designed, configured, validated, and deployed—entirely within Claude Code.
 
 ## What Makes DryDock Different
 
-Unlike other agent frameworks that simply provide pre-built agents, **AgentDryDock BUILDS agents**. It's a meta-framework that uses modular prompt architecture to create complete, standalone AI systems tailored to your specific needs.
+Unlike other agent frameworks that simply provide pre-built agents, **DryDock BUILDS agents**. It's a meta-framework that uses modular prompt architecture to create complete, standalone AI systems tailored to your specific needs.
 
 ## Quick Start
 
@@ -15,7 +15,7 @@ Unlike other agent frameworks that simply provide pre-built agents, **AgentDryDo
 Provide the `drydock.activationkey` file to Claude:
 
 ```
-I want to use the drydock.activationkey file to activate AgentDryDock
+I want to use the drydock.activationkey file to activate DryDock
 ```
 
 ### 2. Choose Your Path
@@ -61,7 +61,7 @@ dry_dock/
 
 ## Available Templates
 
-AgentDryDock includes **20 production-ready templates** covering engineering, product, design, business, and specialized roles. Each template includes 10 comprehensive capabilities, personality configuration, security constraints, and detailed workflows.
+DryDock includes **20 production-ready templates** covering engineering, product, design, business, and specialized roles. Each template includes 10 comprehensive capabilities, personality configuration, security constraints, and detailed workflows.
 
 ### Engineering & Development (8 Templates)
 
@@ -216,7 +216,7 @@ Pre-configured communication styles:
 
 ## How It Works
 
-AgentDryDock operates entirely through conversational interaction within Claude Code:
+DryDock operates entirely through conversational interaction within Claude Code:
 
 1. **Activation** - You provide the `drydock.activationkey` to Claude
 2. **Menu Interface** - DryDock presents an interactive menu of options
@@ -310,7 +310,7 @@ Generated agents are complete, documented, and ready for immediate use.
 
 ## Philosophy
 
-AgentDryDock follows the modular prompt architecture philosophy:
+DryDock follows the modular prompt architecture philosophy:
 
 1. **Separation of Concerns** - Building agents is separate from being an agent
 2. **Configuration Over Code** - Behaviors defined declaratively, not procedurally
@@ -415,4 +415,4 @@ See the [LICENSE.txt](LICENSE.txt) file for complete terms and conditions.
 
 ---
 
-**AgentDryDock**: Building the agents that build your business.
+**DryDock**: Building the agents that build your business.
