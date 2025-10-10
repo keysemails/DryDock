@@ -56,7 +56,9 @@ dry_dock/
 │   ├── core_functions.library     # Function definitions
 │   ├── personalities.library      # Communication styles
 │   └── workflows.library          # Orchestration patterns
-└── output/                        # Your generated agents
+├── output/                        # Your generated agents
+└── CLAUDE.md                      # Orchestration, keeps System in check (not used to build this system, used to guide post-production)
+
 ```
 
 ## Available Templates
