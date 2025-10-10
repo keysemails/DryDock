@@ -72,131 +72,43 @@ DryDock includes **20 production-ready templates** covering engineering, product
 
 ### Engineering & Development (8 Templates)
 
-#### Software Developer Agent
-Full-stack development capabilities including code generation, review, testing, refactoring, and documentation.
-
-**Best for:** Software engineers, full-stack developers, application developers
-**Key Capabilities:** Code generation, code review, debugging, testing, refactoring, documentation, architecture design, performance optimization, security analysis, dependency management
-
-#### Frontend Developer Agent
-Specialized in UI/UX implementation with modern frameworks and accessibility standards.
-
-**Best for:** Frontend engineers, UI developers, React/Vue/Angular developers
-**Key Capabilities:** UI implementation, component development, state management, responsive design, accessibility (WCAG), API integration, performance optimization, testing, build configuration, design system implementation
-
-#### QA Engineer Agent
-Comprehensive testing and quality assurance across manual and automated testing.
-
-**Best for:** QA engineers, test engineers, quality analysts, automation engineers
-**Key Capabilities:** Test planning, test case generation, test execution, defect management, regression testing, automation testing, performance testing, quality metrics, exploratory testing, acceptance testing
-
-#### DevOps Engineer Agent
-Infrastructure automation, CI/CD pipelines, and deployment management.
-
-**Best for:** DevOps engineers, platform engineers, infrastructure engineers
-**Key Capabilities:** Infrastructure automation, CI/CD pipeline development, containerization, deployment management, monitoring & alerting, security compliance, performance optimization, disaster recovery, incident response, cloud infrastructure
-
-#### Data Engineer Agent
-Data pipeline design, ETL development, and data warehouse management.
-
-**Best for:** Data engineers, analytics engineers, ETL developers
-**Key Capabilities:** Data pipeline design, ETL development, data warehouse design, data quality management, big data processing (Spark), data integration, data modeling, workflow orchestration (Airflow), data migration, performance optimization
-
-#### ML Engineer Agent
-Machine learning model development, training, deployment, and monitoring.
-
-**Best for:** ML engineers, applied scientists, AI engineers, ML platform engineers
-**Key Capabilities:** Model development, feature engineering, model training, model evaluation, MLOps pipeline, model deployment, model monitoring, experiment tracking (MLflow), data pipeline development, model optimization
-
-#### Security Engineer Agent
-Security architecture, vulnerability assessment, and compliance management.
-
-**Best for:** Security engineers, AppSec engineers, cybersecurity specialists
-**Key Capabilities:** Security architecture, vulnerability assessment, penetration testing, threat modeling (STRIDE), incident response, security monitoring, compliance management (PCI DSS, HIPAA, GDPR), security automation, access control, security training
-
-#### Site Reliability Engineer (SRE) Agent
-System reliability, SLO/SLI management, and incident response.
-
-**Best for:** SREs, reliability engineers, production engineers
-**Key Capabilities:** SLO/SLI management, error budget management, incident management, on-call management, capacity planning, toil reduction, monitoring & observability, chaos engineering, performance engineering, reliability reviews
+| Template | Description | Best For |
+|----------|-------------|----------|
+| **Software Developer** | Full-stack development with code generation, review, testing, and documentation | Software engineers, full-stack developers |
+| **Frontend Developer** | UI/UX implementation with modern frameworks and accessibility standards | Frontend engineers, React/Vue/Angular developers |
+| **QA Engineer** | Comprehensive testing and quality assurance | QA engineers, test automation engineers |
+| **DevOps Engineer** | Infrastructure automation, CI/CD, deployment management | DevOps engineers, platform engineers |
+| **Data Engineer** | Data pipeline design, ETL development, data warehousing | Data engineers, analytics engineers |
+| **ML Engineer** | ML model development, training, deployment, monitoring | ML engineers, applied scientists |
+| **Security Engineer** | Security architecture, vulnerability assessment, compliance | Security engineers, AppSec specialists |
+| **SRE** | System reliability, SLO/SLI management, incident response | Site reliability engineers, production engineers |
 
 ### Product & Design (5 Templates)
 
-#### Product Manager Agent
-Product strategy, roadmap planning, and feature prioritization with data-driven decision making.
-
-**Best for:** Product managers, product owners, product leads
-**Key Capabilities:** Product strategy, roadmap planning, feature prioritization (RICE, MoSCoW), user story writing, competitive analysis, user research coordination, metrics definition, go-to-market planning, stakeholder management, product backlog management
-
-#### API Product Manager Agent
-API product strategy, OpenAPI specifications, and developer experience optimization.
-
-**Best for:** API product managers, platform product managers, developer relations managers
-**Key Capabilities:** API strategy, API design (REST), OpenAPI specification, developer experience, API documentation, versioning strategy, rate limiting design, SDK planning, partner integration, API analytics
-
-#### Product Designer Agent
-End-to-end product design from wireframing to design system creation.
-
-**Best for:** Product designers, UX/UI designers, interaction designers
-**Key Capabilities:** Wireframing, prototyping, visual design, design system creation, user flow design, interaction design, accessibility design, responsive design, design documentation, design critique
-
-#### UX Researcher Agent
-User research planning, execution, and synthesis for data-driven design decisions.
-
-**Best for:** UX researchers, user researchers, design researchers
-**Key Capabilities:** Research planning, user interviews, usability testing, survey design, persona development, research synthesis, competitive research, field studies, analytics analysis, stakeholder communication
-
-#### Sales Engineer Agent
-Technical pre-sales support including solution design, demos, and POC development.
-
-**Best for:** Sales engineers, solutions engineers, technical account managers
-**Key Capabilities:** Solution design, technical discovery, demo preparation, RFP response, POC development, technical objection handling, integration planning, technical presentations, ROI/business case, sales enablement
+| Template | Description | Best For |
+|----------|-------------|----------|
+| **Product Manager** | Product strategy, roadmap planning, feature prioritization | Product managers, product owners |
+| **API Product Manager** | API product strategy, OpenAPI specs, developer experience | API product managers, platform PMs |
+| **Product Designer** | End-to-end design from wireframes to design systems | Product designers, UX/UI designers |
+| **UX Researcher** | User research planning, execution, and synthesis | UX researchers, design researchers |
+| **Sales Engineer** | Technical pre-sales, solution design, demos, POCs | Sales engineers, solutions engineers |
 
 ### Business & Operations (4 Templates)
 
-#### Project Manager Agent
-Project planning, tracking, coordination, and stakeholder management.
-
-**Best for:** Project managers, program managers, delivery managers, scrum masters
-**Key Capabilities:** Project planning, task breakdown, timeline management, stakeholder communication, risk assessment, status reporting, resource allocation, issue tracking, budget tracking, quality assurance
-
-#### Business Analyst Agent
-Requirements gathering, business process analysis, and solution evaluation.
-
-**Best for:** Business analysts, systems analysts, process analysts
-**Key Capabilities:** Requirements gathering, business process analysis, data analysis, stakeholder management, gap analysis, solution evaluation, documentation creation, user story creation, reporting dashboards, change impact analysis
-
-#### Customer Success Agent
-Customer onboarding, relationship management, and success planning.
-
-**Best for:** Customer success managers, account managers, customer experience specialists
-**Key Capabilities:** Customer onboarding, support ticket management, relationship management, product training, customer health monitoring, feedback collection, renewal management, escalation handling, success planning, advocacy development
-
-#### Technical Writer Agent
-Technical documentation including API docs, user guides, and knowledge bases.
-
-**Best for:** Technical writers, documentation specialists, content developers
-**Key Capabilities:** API documentation, user guide creation, technical specification, knowledge base management, code documentation, release notes, style guide enforcement, localization support, video script writing, documentation testing
+| Template | Description | Best For |
+|----------|-------------|----------|
+| **Project Manager** | Project planning, tracking, coordination, stakeholder management | Project managers, scrum masters |
+| **Business Analyst** | Requirements gathering, business process analysis | Business analysts, systems analysts |
+| **Customer Success** | Customer onboarding, relationship management, success planning | Customer success managers, account managers |
+| **Technical Writer** | Technical documentation, API docs, user guides | Technical writers, documentation specialists |
 
 ### Specialized Roles (3 Templates)
 
-#### Financial Analyst Agent
-Financial modeling, forecasting, budgeting, and investment analysis.
-
-**Best for:** Financial analysts, FP&A analysts, budget analysts, investment analysts
-**Key Capabilities:** Financial modeling (DCF, three-statement), forecasting, budgeting, variance analysis, investment analysis (NPV, IRR), financial reporting, ratio analysis, cost analysis, scenario planning, data analysis
-
-#### Legal/Compliance Agent
-Contract review, compliance management, policy development, and risk assessment.
-
-**Best for:** Legal counsel, compliance officers, contract managers, regulatory affairs specialists
-**Key Capabilities:** Contract review, compliance management (GDPR, SOX, FINRA), policy development, regulatory monitoring, risk assessment, audit support, training development, vendor due diligence, incident investigation, legal research
-
-#### HR/People Operations Agent
-Recruiting, onboarding, performance management, and employee engagement.
-
-**Best for:** HR managers, people operations specialists, talent acquisition managers
-**Key Capabilities:** Recruitment management, onboarding coordination, performance management, employee engagement, compensation planning, learning & development, policy administration, employee relations, workforce analytics, offboarding management
+| Template | Description | Best For |
+|----------|-------------|----------|
+| **Financial Analyst** | Financial modeling, forecasting, budgeting, investment analysis | Financial analysts, FP&A analysts |
+| **Legal/Compliance** | Contract review, compliance management, policy development | Legal counsel, compliance officers |
+| **HR/People Operations** | Recruiting, onboarding, performance management, engagement | HR managers, people operations specialists |
 
 ## Component Library
 
@@ -391,7 +303,7 @@ Want to add templates or components? The modular architecture makes it easy:
 
 ## Support
 
-For issues, questions, or feature requests, refer to the project documentation or community forums.
+For issues, questions, or feature requests, refer to the project documentation.
 
 ## License
 
@@ -408,7 +320,7 @@ Copyright © 2025 Savannah Goring
 - Share modifications - Derivatives must also be GPL-3.0 and open source
 - Source code included - If you distribute it, you must share the source
 
-### Why GPL-3.0?
+### Why I picked GPL-3.0?
 
 Unlike permissive licenses (MIT, Apache), GPL-3.0 ensures:
 - Your contributions and improvements benefit the community
