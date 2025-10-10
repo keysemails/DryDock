@@ -2,6 +2,11 @@
 
 **Build production-ready AI agents in minutes using modular prompt architecture.**
 
+[![Version](https://img.shields.io/badge/version-1.0.0-blue.svg)](https://github.com/savannah-i-g/DryDock)
+[![License](https://img.shields.io/badge/license-GPL3.0-green.svg)](LICENSE)
+[![Compatibility](https://img.shields.io/badge/AI-Claude%20Code-orange.svg)](https://github.com/savannah-i-g/DryDock)
+[![Compatibility](https://img.shields.io/badge/Functionality-Agent%20Construction%20Framework-red.svg)](https://github.com/savannah-i-g/DryDock)
+
 DryDock is a meta-framework that creates specialized AI agents for business and productivity roles. It acts as an intelligent "shipyard" where agents are designed, configured, validated, and deployed—entirely within Claude Code.
 
 ## What Makes DryDock Different
